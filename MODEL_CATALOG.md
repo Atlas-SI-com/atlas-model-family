@@ -22,10 +22,10 @@ This catalogue is an engineering register, not a marketing list. Status must ref
 
 | Model / family | Provenance | Status | Intended workload | Notes |
 |---|---|---|---|---|
-| Liquid AI LFM3 family (Omni) | UPSTREAM | Proposed | Multimodal interaction; speech/voice streaming research | Validate exact checkpoint, license, runtime and streaming path before selection. |
+| Liquid AI LFM3 family (Omni) | UPSTREAM | Under evaluation | Multimodal interaction; speech/voice streaming research | LFM3-Omni-2B GGUF Q4_K_M loaded on AtlasBot-AWS; authenticated local text smoke test passed. Vision, audio, realtime voice, and performance evaluation remain pending. See [evaluation record](evaluations/LFM3-Omni-2B/2026-12-06.md). |
 | Qwen family (candidate checkpoint TBD) | UPSTREAM | Proposed | Development and asynchronous workloads | Select exact model/revision only after workload and hardware evaluation. |
 
-These are candidates only. No performance, deployment readiness, license clearance, or Atlas ownership is asserted here.
+No Atlas ownership is claimed for upstream models. A successful download or a single smoke test is not sufficient for validation or release.
 
 ## Required fields for every model entry
 
